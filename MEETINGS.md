@@ -1,6 +1,7 @@
 Welcome to the SOEN341_Website wiki!
 
-**Meeting 1: **
+
+**Meeting 1:**
 _January 19th 2018, 30min_
 
 Decided on how the website will work. Defined the overall projects, core features and began talking about supplementary ideas in general. 
