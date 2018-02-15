@@ -1,42 +1,39 @@
 # Welcome to the SOEN341_Website wiki!
 
-Online discussions (SCRUM meetings) are held daily on a Facebook group chat. Each member is given the opportunity to express their thoughts and contribute to the development of the project.
+_Online discussions (SCRUM meetings) are held daily on a Facebook group chat and Slack. Each member is given the opportunity to express their thoughts and contribute to the development of the project._
 
-## Meeting 1:
+## Meeting 1: Team meeting
 _January 19th 2018, 30min <br> All members present_
 
-- Website functionality that should be implemented was decided on the get-go. 
+Introduction to team members 
+Discussion on what we expect from this project:
+- Website functionality that should be implemented was decided 
 - Overview of project was defined, began general discussion of adding core features and other supplementary ideas. 
 - Reached a consensus on the number of pages the website should have; roughly designed composition and contents for each page.
-- Web server/host was determined, and the programming languages for frontend and backend (JS, CSS) were chosen, with team members' preference taken into account.
-
-
-## Online discussion:
-
-Name of the website was decided.
+- Web server/host was determined, and the programming languages for frontend and backend (JS, CSS) were chosen, with team members' preference of language taken into account.
 
 
 ## Meeting 2: Meeting with TA
 _January 22nd 2018, 45min <br> All members present_
 
-- Tasks for sprint 1 has been clearly defined, including separation of tasks within the team based on members' choice.
+Tasks for starting sprint 1 defined:
+- Separation of tasks (pages to do) within the team based on members' preference.
 - Tasks prepared in Back-log.
-- Environment and setup were discussed. 
+- Environment and setup discussed. 
+- Familiarization with Github and working environment (includes testing commits, *NB: testing unrelated to project commits)
 
 
 ## Meeting 3: Team meeting
 _January 26th 2018, 45min <br> All members present_
 
-- Tasks separated for every member of the team.
-
-
-## Online discussion: Team meeting
-
-- Possible design of website logo was discussed and a member was assigned to create a draft.
+Tasks separated for members of the team.
+- Preparing for next spring, discuss ideas for features, functionality.
+- Decided on name of the website (Open Minded Questions)
+- Karl will design the logo 
 
 
 ## Meeting 4: Meeting with TA
-_February 2nd 2018, 45min <br> Members present: Yanis, Skander, Karl, Wu, Michael, Kasthurie, Tristan_
+_February 2nd 2018, 45min <br> Members present: Yanis, Skander, Karl, Alice, Michael, Kasthurie, Tristan_
 
 Yanis helped the team set up our database
 Feedback from TA:
@@ -44,6 +41,7 @@ Feedback from TA:
 - Discussions should be logged on Github;
 - TA wants to be notified via email if a team member will not be able to attend the meeting;
 - If any information is needed, check Github repo (posted on Moodle) for examples.
+
 
 ## Online discussion: Team meeting
 _February 2nd, 2018 <br> All members present_
@@ -55,7 +53,7 @@ Discussed methods to split the tasks in order to efficiently implement features 
 This method was chosen because it lets the pair work on front end as well as back end. The pair will be chosen randomly and the page they will be working on will also be assigned randomly, so each pair will learn about and understand other people's code.
 
 ## Meeting 5: Team meeting 
-_February 5th, 2018, 45mins<br> Members present: Yanis, Skander, Karl, Berfin, Wu, Michael, Tristan_
+_February 5th, 2018, 45mins<br> Members present: Yanis, Skander, Karl, Berfin, Alice, Michael, Tristan_
 
 - Discussed method to split the task, and why it was the most efficient way.
 - Split the teams and pages to be worked on, based on results of drawing
@@ -85,19 +83,30 @@ Discussed what to do for the following week:
 - All pages should be connected at this point.
 - Discussed model for the question (title, description), username/password, and how it should be inserted in the database. (see previous meeting)
 
-## Meeting 6: Team meeting
+IMPORTANT: Each member should be finished their part by Sunday night. If some parts cannot be worked on in parallel, the person working on the first part should be done by Saturday to leave sufficient time for the other member.
+
+Following the grading for Sprint 1, points to improve include the following:
+- More clear documentation for meetings
+- More detailed referenced commits on Github
+- Include discussions on Github, as well as reviews.
+
+
+## Meeting 7: Team meeting
 _February 12th, 2018, 45mins <br> All members present_
 
-Travis CI ?
 Finalize sprint 2
-- Check with team members to see where they are in the project, whether they need help with certain functionalities or features
+- Check with sub-teams to see where they are in the project, whether they need help with implementing functionalities or features <br>
+- - Yanis/Alice: Alice is done her part, waiting for teams to finalize connecting pages. Code extracted from Michael's part and added to a new file Header.php. Yanis is working on his part.
+- - Skander/Karl: Everything is going well, index page is done.
+- - Michael/Tristan: Michael is done his part. Tristan is waiting for Github master to be updated to include Header.php file to add his part.
+- - Berfin/Kasthurie: Kasthurie is done her part. Berfin was waiting for Skander/Karl's team.
+- Begin merging branches from each sub-team after testing and checking
 
-Discuss features for Sprint 3
-- Display questions on homepage
-- Forget password?
-- Maybe tags?
-- Profile page?
-- Suggested questions in Question page - place holder div is currently set up
+Discussion - Features for Sprint 3
+- Display questions on homepage 
+- Forget password option for entering passwords
+- Search questions based on tags (?)
+- Profile page for user, page may contain list of questions asked and replies (by user). Potentially include extra things like trophies or achievements of some sort (e.g. "100 thumbs-up for response").
+- Add div for Suggested questions (or Related questions) in Question page - placeholder div is currently set up
 - Footer for webpage
-- Filter for search results 
-- Replies, most thumbsup
+- Option to filter for search results (e.g. based on date added, number of thumbs-up) and replies. 
