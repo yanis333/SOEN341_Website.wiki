@@ -75,7 +75,7 @@ Skander – Karl → page 2. Add page <br>
 
 
 ## Meeting 6: Meeting with TA 
-_February 9th, 2018 <br> All members present_
+_February 9th, 2018, 45mins <br> All members present_
 
 Discussed what to do for the following week:
 - Search box and search tag
