@@ -107,6 +107,29 @@ Discussion - Features for Sprint 3
 - Forget password option for entering passwords
 - Search questions based on tags (?)
 - Profile page for user, page may contain list of questions asked and replies (by user). Potentially include extra things like trophies or achievements of some sort (e.g. "100 thumbs-up for response").
-- Add div for Suggested questions (or Related questions) in Question page - placeholder div is currently set up
+- Add div for Related questions in Question page - placeholder div is currently set up
 - Footer for webpage
 - Option to filter for search results (e.g. based on date added, number of thumbs-up) and replies. 
+
+## Meeting 8: Meeting with TA 
+_February 16th, 2018, 60mins <br> All members present_
+
+Bugs <br>
+_Known bugs discovered during testing, they should be fixed before Sprint 3 features are implemented_
+- [Search] case insensitive, space issue when searching - Berfin
+- [Question] User can vote for a reply more than once => should only be once – Yanis
+
+Additional Features <br>
+_To be implemented for sprint 3_
+- [Question] Add date for replies - Yanis
+- [Registration] Confirm password is not encrypted at the moment - Tristan/Karl
+- [Registration] Should check if email entered by user is a valid email address - Tristan/Karl
+- [Question] Recommended questions based on tags
+- [Profile] Should display questions asked, replies provided, and "profile rep" (e.g. an accumulation of points based on answers and/or questions) 
+
+
+New teams formed for the next sprint: 
+- Tristan – Karl → login, register, forget password features 
+- Michael – Kasthurie → related questions, filter questions and replies by date or relevance 
+- Alice – Berfin → search page, footer 
+- Skander – Yanis → profile page, vote for best reply 
