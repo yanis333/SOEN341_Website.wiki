@@ -147,16 +147,20 @@ Result of discussion on splitting the tasks per each individual:
 - Berfin: Filter options for the search results
 - Skander: Profile page
 - Yanis: Profile page
+
 There are other miscellaneous tasks for (e.g. footer), but they are not a priority for this sprint, and will be done if a member has free time after completing their task and testing.
+
+Database <br>
+_Database tables will be updated: current database has 3 tables (questionlog, reply_list, user)_
+- New columns will be added to each table based on sprint needs and tasks
 
 ## Meeting 10: Team meeting
 _February 26th, 2018, 30mins <br> All members present_
 
-Brief update on how each member is doing regarding their tasks. 
-* Michael has completed his tasks, he will be assisting other members with their issues and doing testing. More may be assigned to him later depending on how the sprint goes.
+Brief update on how each member is doing regarding their tasks. <br>
+_Note: Yanis wants everyone to be finished by this Sunday so he will have time to review and merge the codes._
+* Michael has completed his previously assigned tasks. He is subsequently assigned to do the Homepage. Michael will also be assisting other members with their issues and doing testing. More may be assigned to him later depending on how the sprint goes.
 * Karl is almost done with his part. 
 * Berfin started her task but needs more details information regarding Qwidgets. 
 * The rest of the team is either waiting on another member or still doing research for their part.
 * Yanis and Skander will be collaborating to finish their part on Friday. 
-
-Yanis wants everyone to be finished by this Sunday so he will have time to review and merge the codes.
