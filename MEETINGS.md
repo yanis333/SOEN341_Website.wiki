@@ -133,3 +133,30 @@ New teams formed for the next sprint:
 - Michael – Kasthurie → related questions, filter questions and replies by date or relevance 
 - Alice – Berfin → search page, footer 
 - Skander – Yanis → profile page, vote for best reply 
+
+
+## Meeting 9: Team meeting
+_February 21st, 2018, 45mins <br> All members present_
+
+Result of discussion on splitting the tasks per each individual:
+- Tristan: Create a forget password
+- Karl: Register popup fix
+- Michael: Choose best reply and make it at the top
+- Kasthurie: Related questions feature for the user
+- Alice: Additional search feature using tags (checkbox) 
+- Berfin: Filter options for the search results
+- Skander: Profile page
+- Yanis: Profile page
+There are other miscellaneous tasks for (e.g. footer), but they are not a priority for this sprint, and will be done if a member has free time after completing their task and testing.
+
+## Meeting 10: Team meeting
+_February 26th, 2018, 30mins <br> All members present_
+
+Brief update on how each member is doing regarding their tasks. 
+* Michael has completed his tasks, he will be assisting other members with their issues and doing testing. More may be assigned to him later depending on how the sprint goes.
+* Karl is almost done with his part. 
+* Berfin started her task but needs more details information regarding Qwidgets. 
+* The rest of the team is either waiting on another member or still doing research for their part.
+* Yanis and Skander will be collaborating to finish their part on Friday. 
+
+Yanis wants everyone to be finished by this Sunday so he will have time to review and merge the codes.
