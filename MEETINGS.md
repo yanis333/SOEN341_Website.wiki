@@ -165,10 +165,8 @@ _Note: Yanis wants everyone to be finished by this Sunday so he will have time t
 * The rest of the team is either waiting on another member or still doing research for their part.
 * Yanis and Skander will be collaborating to finish their part on Friday. 
 
-## Meeting 11: Team meeting Skander absent, the rest was present
-_March 5th, 2018, 30mins <br> All members present_
-
-
+## Meeting 11: Team meeting 
+_March 5th, 2018, 45mins <br> Skander absent, the rest was present_
 
 Topic of the meeting:
 
