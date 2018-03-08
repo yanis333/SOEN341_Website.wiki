@@ -164,3 +164,32 @@ _Note: Yanis wants everyone to be finished by this Sunday so he will have time t
 * Berfin started her task but needs more details information regarding Qwidgets. 
 * The rest of the team is either waiting on another member or still doing research for their part.
 * Yanis and Skander will be collaborating to finish their part on Friday. 
+
+## Meeting 11: Team meeting Skander absent, the rest was present
+_March 5th, 2018, 30mins <br> All members present_
+
+
+
+Topic of the meeting:
+
+Where are we in the project?
+
+Discussing how every part is at, how the merging went, changing the CSS of the file,
+Connecting the profile
+Talking about the login part
+
+What is left to do?
+CSS part 
+
+What we do in sprint 4?
+Css theme style for the webite (certain theme depending on what you pick)
+Achievements  (array – json with multiple tags and the points) need to decide what theme we want
+Edit – update db
+Date column for replies
+Approve-Decline (automatic approve)
+Forget password
+
+Quality of code
+MVC style, backend and front end
+
+
