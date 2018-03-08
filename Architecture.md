@@ -3,4 +3,5 @@ For the backend, each function contains their own backend. Whenever the page nee
 This is an image of the frontend architecture and how the pages are linked.
 
 
+![](https://github.com/yanis333/SOEN341_Website/blob/travisTesting/Img/architecture.png)
 
