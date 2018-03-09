@@ -171,23 +171,23 @@ _March 5th, 2018, 45mins <br> Skander absent, the rest was present_
 Topic of the meeting:
 
 Where are we in the project?
+- Discussed where each member is at for their part, how the merging went
+- Plan to change CSS of the files, for nav bar, and each page (Alice and Tristan)
+- Connect profile (Yanis and Skander)
+- Talk about the login part: login/register popup opacity (Karl)
 
-Discussing how every part is at, how the merging went, changing the CSS of the file,
-Connecting the profile
-Talking about the login part
+For the remainder of this sprint, we will work on the previously mentioned parts, and focus on basic CSS.
+<br>There is consensus of having a theme for our website, but it is currently undecided. 
 
-What is left to do?
-CSS part 
-
-What we do in sprint 4?
-Css theme style for the webite (certain theme depending on what you pick)
-Achievements  (array – json with multiple tags and the points) need to decide what theme we want
-Edit – update db
-Date column for replies
-Approve-Decline (automatic approve)
-Forget password
+Plans for Sprint 4
+- CSS theme style for the website (certain theme depending on what you pick)
+- Achievements  (array – json with multiple tags and the points): will be based on website theme (TBD)
+- Edit Question/Answer provided if you are logged in – update db
+- Add date column for replies
+- Modify approve-Decline feature (automatic approve): currently answer needs to be approved to be shown
+- Forget password: send email to user ?
 
 Quality of code
-MVC style, backend and front end
+- MVC style, backend and front end
 
 
