@@ -165,7 +165,22 @@ _Note: Yanis wants everyone to be finished by this Sunday so he will have time t
 * The rest of the team is either waiting on another member or still doing research for their part.
 * Yanis and Skander will be collaborating to finish their part on Friday. 
 
-## Meeting 11: Team meeting 
+## Meeting 11: Meeting with TA 
+_March 2nd, 2018, 60mins <br> All members present_
+
+- Show “choose best reply” for last sprint > misunderstanding from last time
+- Karl: OMQ Register popup (?) 
+- - Prototype 
+- CSS style sheet for sprint 3 > make it prettier, more put together	
+
+Sprint 4 
+– have a meeting and discuss features, come up with issues by end of sprint 3
+- edit question
+- edit reply
+- achievement system, rep in community
+
+
+## Meeting 12: Team meeting 
 _March 5th, 2018, 45mins <br> Skander absent, the rest was present_
 
 Topic of the meeting:
@@ -190,4 +205,21 @@ Plans for Sprint 4
 Quality of code
 - MVC style, backend and front end
 
+## Meeting 11: Meeting with TA 
+_March 9th, 2018, 60mins <br> All members present_
+
+Presented Sprint 3 product to TA <br>
+Received feedback to modify our website for the following topics:
+- Grid – No id should be shown in the grid for questions and answers > should only be in the database
+- Display top 100 tags for Advanced search tag box > instead of showing ALL of them, because there could be too many
+- Change password for profile > confirm change password/type old password
+- Spoiler > based on the idea that we are doing an anime themed website. Users should be able to tag/mark a question or reply as "spoilers", and have the option to make it hidden
+
+## Meeting 13: Team meeting for Achievements
+_March 12, 2018, 45mins <br> Members present: Yanis, Michael, Alice, Tristan, Kasthurie, Skander_
+
+Discussed how to do the achievements
+- Current ideas: achievement based on number of questions posted, number of replies; and number of replies based on certain tags (e.g. Naruto themed achievements).
+- Probably will have to change database
+- The achievements tag-based achievement is attainable by incrementing a separate counter for each iteration of the individual tag.
 
