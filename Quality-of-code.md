@@ -6,3 +6,7 @@ This way, we can separate who manipulates the data, who displays it and who mode
 
 Html is used for the View and we use jquery to connect the frontend and the backend. We follow the format of this pattern taken from this website.
 https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
+
+Coding Convention:
+
+For our database, we are using all lower case name with an underscore between words for a single column such as number_of_questions for example. The database all contain an ID which is auto-incremented for every table.
