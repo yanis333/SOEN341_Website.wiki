@@ -205,7 +205,7 @@ Plans for Sprint 4
 Quality of code
 - MVC style, backend and front end
 
-## Meeting 11: Meeting with TA 
+## Meeting 13: Meeting with TA 
 _March 9th, 2018, 60mins <br> All members present_
 
 Presented Sprint 3 product to TA <br>
@@ -215,7 +215,7 @@ Received feedback to modify our website for the following topics:
 - Change password for profile > confirm change password/type old password
 - Spoiler > based on the idea that we are doing an anime themed website. Users should be able to tag/mark a question or reply as "spoilers", and have the option to make it hidden
 
-## Meeting 13: Team meeting for Achievements
+## Meeting 14: Team meeting for Achievements
 _March 12, 2018, 45mins <br> Members present: Yanis, Michael, Alice, Tristan, Kasthurie, Skander_
 
 Discussed how to do the achievements
@@ -223,3 +223,15 @@ Discussed how to do the achievements
 - Probably will have to change database
 - The achievements tag-based achievement is attainable by incrementing a separate counter for each iteration of the individual tag.
 
+## Meeting 15: Meeting with TA
+_March 12, 2018, 45mins <br> All members present_
+
+Showed TA idea for website, bug fixes.
+
+## Meeting 14: Team meeting
+_March 12, 2018, 45mins <br> All members present
+
+Discussed where each member is at for their part:
+- Tristan, Kasthurie, Alice, Michael are done their parts
+- Karl still working on forget password feature (may require further assistance), Skander and Yanis are also in progess
+- Alice and Tristan will be finishing CSS once the everything else is merged 
