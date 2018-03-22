@@ -12,3 +12,7 @@ https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
 For our database, we are using all lower case name with an underscore between words for a single column such as number_of_questions for example. The database all contain an ID which is auto-incremented for every table.
 
 The html components such as buttons/div are named with ID and sometimes class depending on what attributes we are giving to those components. 
+
+For the backend which was in php, we followed this convention: https://www.php-fig.org/psr/psr-2/
+
+For the jquery/javascript: https://contribute.jquery.org/style-guide/js/
